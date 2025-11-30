@@ -7,11 +7,12 @@ CampusRide is a ride-sharing platform designed to help university students share
 #Prototype Scope
 This project is a **UI-based prototype** (no backend).  
 The implemented parts include:
-- Signup interface  
-- Login interface  
-- Create Ride interface  
-- Search Ride interface  
-- Profile interface  
+- Signup Page  
+- Login Page
+- Home Page  
+- Create Ride Page  
+- Find Ride Page  
+- Profile Page  
 
 Other features such as matching, messaging, admin panel, and tracking will be completed in future development.
 
